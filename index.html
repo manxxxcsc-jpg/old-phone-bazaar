@@ -1,14 +1,108 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Home | OLD PHONE BAZAAR</title><link rel="stylesheet" href="style.css"></head>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home | OLD PHONE BAZAAR</title>
+<link rel="stylesheet" href="style.css">
+</head>
 <body>
+
 <div class="topbar">Buy and sell pre-owned phones with confidence</div>
-<header><div class="nav"><a class="brand" href="index.html">OLD PHONE <span>BAZAAR</span></a>
+
+<header>
+<div class="nav">
+<a class="brand" href="index.html">OLD PHONE <span>BAZAAR</span></a>
 <nav>
-<a href="index.html">Home</a><a href="buy.html">Buy Phones</a><a href="vintage.html">Vintage</a><a href="sell.html">Sell Phone</a><a href="chat.html">Private Chat</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="admin.html">Admin</a>
-</nav></div></header>
+<a href="index.html">Home</a>
+<a href="buy.html">Buy Phones</a>
+<a href="vintage.html">Vintage</a>
+<a href="sell.html">Sell Phone</a>
+<a href="chat.html">Private Chat</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a href="admin.html">Admin</a>
+</nav>
+</div>
+</header>
+
 <main class="container">
-<section class="hero"><span class="pill">WELCOME TO OLD PHONE BAZAAR</span><h1>Find your next phone.<br>Give your old phone a new life.</h1><p>Explore pre-owned smartphones, discover classic vintage devices, or list your phone for interested buyers.</p><div class="actions"><a class="btn light" href="buy.html">Browse Phones</a><a class="btn outline" href="sell.html">Sell Your Phone</a></div></section>
-<section style="margin-top:34px"><div class="section-head"><h2>Explore the Bazaar</h2><p class="muted">Buy, sell and discover vintage phones.</p></div><div class="grid"><article class="card"><h3>Buy Phones</h3><p class="muted">Browse available second-hand smartphones.</p><a class="btn" href="buy.html">View Phones</a></article><article class="card"><h3>Vintage Phones</h3><p class="muted">Discover classic and collectible mobile phones.</p><a class="btn" href="vintage.html">Explore Vintage</a></article><article class="card"><h3>Sell Your Phone</h3><p class="muted">Submit phone details and photos for review.</p><a class="btn" href="sell.html">List a Phone</a></article></div></section>
-<div id="app-status" class="status">Connecting to Old Phone Bazaar...</div>
-</main><footer><div class="foot"><div><b>OLD PHONE BAZAAR</b><br><span>Pre-owned phones, made simple.</span></div><div><a href="about.html">About</a><a href="contact.html">Contact</a><a href="chat.html">Private Chat</a></div><div>© 2026 Old Phone Bazaar</div></div></footer>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="app.js"></script></body></html>
+
+<section class="hero">
+<span class="pill">WELCOME TO OLD PHONE BAZAAR</span>
+<h1>Find your next phone.<br>Give your old phone a new life.</h1>
+<p>Explore pre-owned smartphones, discover classic vintage devices, or list your phone for interested buyers.</p>
+<div class="actions">
+<a class="btn light" href="buy.html">Browse Phones</a>
+<a class="btn outline" href="sell.html">Sell Your Phone</a>
+</div>
+</section>
+
+<section style="margin-top:34px">
+<div class="section-head">
+<h2>Explore the Bazaar</h2>
+<p class="muted">Buy, sell and discover vintage phones.</p>
+</div>
+
+<div class="grid">
+<article class="card">
+<h3>Buy Phones</h3>
+<p class="muted">Browse available second-hand smartphones.</p>
+<a class="btn" href="buy.html">View Phones</a>
+</article>
+
+<article class="card">
+<h3>Vintage Phones</h3>
+<p class="muted">Discover classic and collectible mobile phones.</p>
+<a class="btn" href="vintage.html">Explore Vintage</a>
+</article>
+
+<article class="card">
+<h3>Sell Your Phone</h3>
+<p class="muted">Submit phone details and photos for review.</p>
+<a class="btn" href="sell.html">List a Phone</a>
+</article>
+</div>
+</section>
+
+<!-- LATEST APPROVED PHONES -->
+<section style="margin-top:40px">
+<div class="section-head">
+<h2>Latest Available Phones</h2>
+<p class="muted">Recently approved phones available for buyers.</p>
+</div>
+
+<div id="listing-status" class="status">Loading phones...</div>
+<div id="phone-listings" class="phone-grid"></div>
+
+<div style="text-align:center;margin-top:25px">
+<a class="btn" href="buy.html">View All Phones</a>
+</div>
+</section>
+
+<div id="app-status" class="status">
+Connecting to Old Phone Bazaar...
+</div>
+
+</main>
+
+<footer>
+<div class="foot">
+<div>
+<b>OLD PHONE BAZAAR</b><br>
+<span>Pre-owned phones, made simple.</span>
+</div>
+<div>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a href="chat.html">Private Chat</a>
+</div>
+<div>© 2026 Old Phone Bazaar</div>
+</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
