@@ -1,0 +1,61 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin Dashboard | OLD PHONE BAZAAR</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">Buy and sell pre-owned phones with confidence</div>
+
+<header>
+<div class="nav">
+<a class="brand" href="index.html">OLD PHONE <span>BAZAAR</span></a>
+<nav>
+<a href="index.html">Home</a>
+<a href="buy.html">Buy Phones</a>
+<a href="vintage.html">Vintage</a>
+<a href="sell.html">Sell Phone</a>
+<a href="chat.html">Private Chat</a>
+<a href="admin.html">Admin Login</a>
+</nav>
+</div>
+</header>
+
+<main class="container">
+<div class="section-head">
+<h1>Admin Dashboard</h1>
+<p class="muted">Manage OLD PHONE BAZAAR listings</p>
+</div>
+
+<div class="card">
+<h2>Administrator Panel</h2>
+<p>Welcome to OLD PHONE BAZAAR Admin Dashboard.</p>
+<button class="btn outline" id="admin-logout" type="button">Logout</button>
+<div id="admin-status" class="status">Checking admin access...</div>
+</div>
+
+<div id="admin-dashboard">
+<h2 style="margin-top:28px">Pending Phone Listings</h2>
+<div id="pending-listings" class="phone-grid"></div>
+</div>
+</main>
+
+<footer>
+<div class="foot">
+<div><b>OLD PHONE BAZAAR</b><br>
+<span>Pre-owned phones, made simple.</span></div>
+<div><a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a href="chat.html">Private Chat</a></div>
+<div>© 2026 Old Phone Bazaar</div>
+</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+</body>
+</html>
