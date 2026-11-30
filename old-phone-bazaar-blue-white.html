@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OLD PHONE BAZAAR | Buy • Sell • Vintage</title>
+<meta name="description" content="Buy and sell pre-owned smartphones, keypad and vintage phones.">
+<style>
+:root{--blue:#155eef;--blue2:#0b3ea8;--ink:#15233b;--muted:#64748b;--line:#e3eaf5;--soft:#f4f8ff;--white:#fff;--shadow:0 12px 35px #173c7512}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f7f9fd;color:var(--ink);font:15px/1.55 Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button{cursor:pointer}
+.topbar{background:#0b3ea8;color:#eaf1ff;text-align:center;padding:7px 14px;font-size:12px}
+header{position:sticky;top:0;z-index:20;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.navwrap{max-width:1180px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.3px;font-size:18px;color:#102b60;white-space:nowrap}
+.brandmark{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#1766f5,#0b3ea8);display:grid;place-items:center;color:white;font-size:20px;box-shadow:0 6px 14px #155eef33}
+nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap}nav a{font-size:13px;font-weight:700;color:#40516c}nav a:hover{color:var(--blue)}
+.btn{border:0;border-radius:11px;padding:11px 16px;background:var(--blue);color:#fff;font-weight:800;box-shadow:0 7px 15px #155eef26;display:inline-flex;align-items:center;justify-content:center;gap:7px}
+.btn:hover{background:var(--blue2)}.btn.light{background:#eaf1ff;color:var(--blue);box-shadow:none}.btn.outline{background:#fff;color:var(--blue);border:1px solid #cbdaf7;box-shadow:none}.btn.small{padding:8px 12px;font-size:12px}
+main{max-width:1180px;margin:auto;padding:24px 22px 60px}
+.hero{border-radius:26px;background:linear-gradient(120deg,#0d3b9a,#1768ed 65%,#69a4ff);color:white;padding:42px;display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;overflow:hidden;position:relative}
+.eyebrow{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:900;color:#d6e5ff}
+h1{font-size:clamp(32px,5vw,54px);line-height:1.08;margin:13px 0 14px;letter-spacing:-1.5px}
+.hero p{color:#e4edff;max-width:570px;font-size:16px}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.hero .btn.light{background:white;color:#164db8}
+.hero-art{min-height:240px;display:grid;place-items:center;position:relative}
+.phone-stack{position:relative;width:270px;height:240px}
+.device{position:absolute;width:112px;height:210px;border:6px solid #dbe8ff;border-radius:22px;background:linear-gradient(145deg,#eff5ff,#8ab6ff);box-shadow:0 20px 40px #062d7966}
+.device:before{content:"";position:absolute;top:7px;left:35px;width:32px;height:5px;border-radius:5px;background:#7798d1}
+.device:after{content:"";position:absolute;inset:25px 8px 12px;border-radius:12px;background:linear-gradient(145deg,#d5e7ff,#4b84df)}
+.device.one{left:24px;top:20px;transform:rotate(-13deg)}.device.two{left:120px;top:4px;transform:rotate(10deg);background:linear-gradient(145deg,#f8fbff,#ccd9ed)}
+.device.two:after{background:linear-gradient(145deg,#e8f0fb,#8ea5c9)}
+.vintage{position:absolute;right:4px;bottom:0;width:86px;height:145px;border:6px solid #d5e3fb;border-radius:18px;background:linear-gradient(145deg,#f5f8ff,#a8bce0);transform:rotate(8deg);box-shadow:0 20px 35px #062d7955}
+.vintage:before{content:"";position:absolute;top:9px;left:24px;width:25px;height:22px;border:3px solid #6c84b1;border-radius:5px;background:#d7e7ff}
+.vintage:after{content:"1 2 3\\A 4 5 6\\A 7 8 9\\A * 0 #";white-space:pre;position:absolute;top:45px;left:14px;line-height:18px;font-size:10px;letter-spacing:6px;color:#3e5682}
+.section{padding:34px 0 8px;scroll-margin-top:85px}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:18px}
+.kicker{color:var(--blue);font-size:11px;font-weight:900;letter-spacing:1.5px;text-transform:uppercase}
+h2{font-size:26px;line-height:1.2;margin:5px 0;color:#152b50}h3{margin:0 0 8px}
+.sub{color:var(--muted);margin:0}.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tile,.panel,.phonecard,.feature{background:white;border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow)}
+.tile{padding:19px;display:flex;align-items:center;gap:13px;transition:.2s}.tile:hover{transform:translateY(-3px);border-color:#b9cff8}
+.tileicon{width:46px;height:46px;display:grid;place-items:center;background:#edf4ff;border-radius:14px;font-size:23px}
+.tile strong{display:block}.tile small{color:var(--muted)}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:16px 0}
+.filters button{border:1px solid #d6e1f2;background:white;color:#52627a;border-radius:99px;padding:8px 14px;font-size:12px;font-weight:800}
+.filters button.active{background:#155eef;color:white;border-color:#155eef}
+.searchrow{display:flex;gap:9px;max-width:540px}.searchrow input{flex:1}
+.phonegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.phonecard{overflow:hidden}.phoneimg{height:190px;background:linear-gradient(145deg,#edf4ff,#dbe8ff);display:grid;place-items:center;position:relative}
+.phoneimg img{width:100%;height:100%;object-fit:cover}.phoneemoji{font-size:76px;filter:drop-shadow(0 8px 8px #42669b33)}
+.tag{position:absolute;top:12px;left:12px;background:#fff;color:#155eef;border-radius:99px;padding:5px 9px;font-size:10px;font-weight:900}
+.phoneinfo{padding:15px}.phoneinfo h3{font-size:16px}.meta{color:var(--muted);font-size:12px}.price{font-size:21px;color:#155eef;font-weight:900;margin:9px 0}
+.cardactions{display:flex;gap:8px;margin-top:12px}.cardactions .btn{flex:1}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{padding:23px}.panel.blue{background:linear-gradient(145deg,#eff5ff,#fff);border-color:#d9e6ff}
+label{display:block;font-size:12px;font-weight:800;color:#43536d;margin:12px 0 5px}
+input,select,textarea{width:100%;border:1px solid #d7e0ed;border-radius:10px;padding:11px 12px;background:#fff;color:#172b4d;outline:none}
+input:focus,select:focus,textarea:focus{border-color:#75a2fa;box-shadow:0 0 0 3px #155eef13}
+textarea{resize:vertical} .muted{color:var(--muted);font-size:13px}.notice{padding:12px 14px;background:#eef5ff;border:1px solid #d7e6ff;color:#35527e;border-radius:11px;font-size:12px;margin:12px 0}
+.tabs{display:flex;gap:8px;margin:14px 0}.tabs button{border:1px solid #d8e3f3;background:white;color:#49617f;border-radius:9px;padding:8px 13px;font-weight:800}.tabs button.active{background:#155eef;color:white;border-color:#155eef}
+.hidden{display:none!important}.msg{font-size:13px;color:#1552b7;margin-top:9px;white-space:pre-wrap}
+.chatlist button{width:100%;text-align:left;margin:5px 0}.chatbox{border:1px solid var(--line);border-radius:13px;padding:13px;margin-top:12px}.messages{max-height:240px;overflow:auto;background:#f3f7fd;border-radius:10px;padding:10px}.bubble{background:#fff;border:1px solid #e0e8f3;border-radius:12px;padding:8px 11px;margin:6px 0;max-width:88%;font-size:13px}.bubble.mine{margin-left:auto;background:#e7f0ff;border-color:#cbdcff}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature{padding:20px}.feature .tileicon{margin-bottom:12px}
+footer{background:#0e2d67;color:#dce8ff;padding:30px 22px}.footwrap{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footlinks{display:flex;gap:15px;flex-wrap:wrap;font-size:13px}
+.adminarea{margin-top:16px;overflow:auto}table{border-collapse:collapse;width:100%;font-size:12px}td,th{padding:9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+@media(max-width:850px){nav{gap:10px}nav a{font-size:12px}.hero{grid-template-columns:1fr;padding:30px}.hero-art{min-height:210px}.tiles{grid-template-columns:repeat(2,1fr)}.phonegrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.navwrap{padding:10px 14px;flex-wrap:wrap}.brand{font-size:15px}.brandmark{width:34px;height:34px}nav{order:3;width:100%;overflow:auto;flex-wrap:nowrap;padding:3px 0 5px}nav a{white-space:nowrap}.navwrap>.btn{margin-left:auto}main{padding:16px 14px 40px}.hero{padding:26px 21px;border-radius:20px}.hero-art{min-height:175px;transform:scale(.82);margin:-8px 0}.tiles{grid-template-columns:1fr 1fr;gap:9px}.tile{padding:12px;gap:8px}.tileicon{width:38px;height:38px;font-size:19px}.tile strong{font-size:12px}.tile small{font-size:10px}.phonegrid{grid-template-columns:1fr 1fr;gap:10px}.phoneimg{height:145px}.phoneemoji{font-size:58px}.phoneinfo{padding:11px}.phoneinfo h3{font-size:13px}.price{font-size:18px}.cardactions{flex-direction:column}.two,.features{grid-template-columns:1fr}.sectionhead{align-items:start;flex-direction:column}.panel{padding:17px}.searchrow{width:100%}h2{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="topbar">India-wide used mobile marketplace · Buyer aur Seller ke liye private chat</div>
+<header><div class="navwrap">
+<a class="brand" href="#home"><span class="brandmark">📱</span><span>OLD PHONE <span style="color:#155eef">BAZAAR</span></span></a>
+<nav><a href="#home">Home</a><a href="#buy">Buy Phones</a><a href="#vintage">Vintage Phones</a><a href="#sell">Sell Your Phone</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<a class="btn small" href="#account">Login / Sign Up</a>
+</div></header>
+<main>
+<section class="hero" id="home">
+<div><div class="eyebrow">A smarter way to buy & sell</div><h1>Purane phone ko dein<br>ek nayi kahani.</h1>
+<p>Apna next smartphone dhoondhein ya apne purane mobile ko naya owner dein. Smartphones, keypad aur classic vintage phones — sab ek jagah.</p>
+<div class="hero-actions"><a class="btn light" href="#buy">Phones Dekhein →</a><a class="btn outline" href="#sell">Apna Phone Bechein</a></div>
+</div>
+<div class="hero-art"><div class="phone-stack"><div class="device one"></div><div class="device two"></div><div class="vintage"></div></div></div>
+</section>
+
+<section class="section" aria-label="Categories">
+<div class="sectionhead"><div><div class="kicker">Explore categories</div><h2>Kis tarah ka phone chahiye?</h2><p class="sub">Apni pasand ki category chunein.</p></div></div>
+<div class="tiles">
+<a class="tile" href="#buy" onclick="setFilter('all')"><span class="tileicon">📱</span><span><strong>Smartphones</strong><small>Android & iPhone</small></span></a>
+<a class="tile" href="#buy" onclick="setFilter('keypad')"><span class="tileicon">☎️</span><span><strong>Keypad Phones</strong><small>Simple & reliable</small></span></a>
+<a class="tile" href="#vintage" onclick="setFilter('vintage')"><span class="tileicon">📟</span><span><strong>Vintage Phones</strong><small>Classic collections</small></span></a>
+<a class="tile" href="#sell"><span class="tileicon">🤝</span><span><strong>Sell Your Phone</strong><small>List your device</small></span></a>
+</div></section>
+
+<section class="section" id="buy">
+<div class="sectionhead"><div><div class="kicker">Browse marketplace</div><h2>Buy Phones</h2><p class="sub">Admin-approved phones yahan dikhai denge.</p></div></div>
+<div class="searchrow"><input id="searchPhone" placeholder="Brand ya model search karein..."><button class="btn" id="searchBtn">Search</button></div>
+<div class="filters"><button class="active" data-filter="all">All Phones</button><button data-filter="smartphone">Smartphones</button><button data-filter="keypad">Keypad</button><button data-filter="vintage">Vintage Phones</button></div>
+<p class="muted" id="listingMsg">Phones load ho rahe hain...</p><div class="phonegrid" id="phoneGrid"></div>
+</section>
+
+<section class="section" id="vintage">
+<div class="sectionhead"><div><div class="kicker">For classic phone lovers</div><h2>Vintage Phone Collection</h2><p class="sub">Nokia, Motorola, Sony Ericsson aur doosre classic phones.</p></div><a class="btn light" href="#sell">Vintage Phone Bechein</a></div>
+<div class="tiles">
+<div class="tile"><span class="tileicon">📟</span><span><strong>Classic Nokia</strong><small>Old-school keypad</small></span></div>
+<div class="tile"><span class="tileicon">☎️</span><span><strong>Motorola Classics</strong><small>Retro designs</small></span></div>
+<div class="tile"><span class="tileicon">📞</span><span><strong>Sony Ericsson</strong><small>Collector favourites</small></span></div>
+<div class="tile"><span class="tileicon">⭐</span><span><strong>Rare Collection</strong><small>Unique old models</small></span></div>
+</div>
+<p class="muted" style="margin-top:12px">Vintage listings dekhne ke liye Buy Phones mein “Vintage Phones” filter chunein.</p>
+</section>
+
+<section class="section" id="sell">
+<div class="sectionhead"><div><div class="kicker">List your device</div><h2>Sell Your Phone</h2><p class="sub">Account banayein, photos upload karein aur listing approval ke liye bhejein.</p></div></div>
+<div class="two">
+<div class="panel blue"><h3>Apna phone aasani se list karein</h3><p class="muted">Phone ki clear photos aur sahi details dein. Admin approval ke baad listing marketplace par dikhegi.</p>
+<div class="notice">• Maximum 5 photos, har photo 5 MB tak<br>• Listing pehle Pending rahegi<br>• Aapka phone number public listing par nahi dikhaya jayega</div>
+<div class="features" style="grid-template-columns:1fr"><div class="feature"><span class="tileicon">🔒</span><strong>Private details</strong><p class="muted">Account details public listing se alag rahengi.</p></div></div>
+</div>
+<div class="panel">
+<h3>Seller Account</h3><div class="tabs"><button id="signupTab" class="active" type="button">Sign Up</button><button id="signinTab" type="button">Login</button></div>
+<form id="sellerAuth"><label>Email</label><input id="sellerEmail" type="email" required autocomplete="email"><label>Password (kam se kam 6 characters)</label><input id="sellerPassword" type="password" minlength="6" required autocomplete="current-password"><button class="btn" id="authSubmit">Account Banayein</button><button class="btn light hidden" type="button" id="sellerLogout">Logout</button><p class="msg" id="authMsg"></p></form>
+<div id="sellerArea" class="hidden">
+<hr style="border:0;border-top:1px solid var(--line);margin:18px 0"><h3>Phone Listing Form</h3>
+<form id="listingForm">
+<label>Brand / Model *</label><input id="model" required maxlength="120" placeholder="e.g. Nokia 3310 / Samsung Galaxy">
+<label>Phone Category *</label><select id="category" required><option value="">Select category</option><option value="smartphone">Smartphone</option><option value="keypad">Keypad Phone</option><option value="vintage">Vintage Phone</option></select>
+<label>Price (₹) *</label><input id="price" type="number" min="1" required>
+<label>City, State *</label><input id="city" required maxlength="120" placeholder="e.g. Darbhanga, Bihar">
+<label>Condition *</label><select id="condition" required><option value="">Choose</option><option>Like new</option><option>Good</option><option>Fair</option><option>For repair</option><option>Keypad</option><option>Vintage</option></select>
+<label>RAM / Storage (smartphone ke liye)</label><input id="specs" maxlength="80" placeholder="e.g. 6GB RAM / 128GB">
+<label>Phone Photos (1–5 images, max 5 MB each) *</label><input id="photos" type="file" accept="image/*" multiple required>
+<label>Details</label><textarea id="details" rows="3" maxlength="1500" placeholder="Phone ki condition aur accessories ke baare mein..."></textarea>
+<button class="btn" id="listingSubmit">Submit Listing</button><p class="msg" id="listingFormMsg"></p>
+</form>
+</div>
+</div></div>
+</section>
+
+<section class="section" id="account">
+<div class="sectionhead"><div><div class="kicker">Your account</div><h2>Private Buyer & Seller Chat</h2><p class="sub">Login ke baad interested listing par chat shuru karein.</p></div></div>
+<div class="panel"><p class="muted">Buyer aur seller website ke andar private messages bhej sakte hain. Phone numbers public nahi dikhaye jaate. Chat access Supabase database permissions par depend karta hai.</p>
+<div id="chatList" class="chatlist"><p class="muted">Chat dekhne ke liye login karein. Kisi phone par “Interested / Chat” dabakar conversation shuru karein.</p></div>
+<div id="chatPanel" class="chatbox hidden"><h3 id="chatTitle">Private Chat</h3><div class="messages" id="messages"></div><label>Message</label><textarea id="chatText" rows="2" maxlength="3000" placeholder="Apna message likhein..."></textarea><button class="btn" id="sendMessage">Send Message</button> <button class="btn light" type="button" id="refreshMessages">Refresh</button><p class="msg" id="chatMsg"></p></div>
+</div></section>
+
+<section class="section" id="about"><div class="sectionhead"><div><div class="kicker">Who we are</div><h2>About OLD PHONE BAZAAR</h2></div></div>
+<div class="panel"><p>OLD PHONE BAZAAR ek online marketplace concept hai jahan log used smartphones, keypad mobiles aur vintage phones ki listings dekh sakte hain. Hamara maksad buyers aur sellers ko ek simple platform par jodna hai.</p><div class="features"><div class="feature"><span class="tileicon">📱</span><h3>Wide choice</h3><p class="muted">Smartphone se classic vintage tak.</p></div><div class="feature"><span class="tileicon">🛡️</span><h3>Review first</h3><p class="muted">Seller listings admin approval ke baad show hoti hain.</p></div><div class="feature"><span class="tileicon">💬</span><h3>Private chat</h3><p class="muted">Buyers aur sellers website par baat kar sakte hain.</p></div></div></div>
+</section>
+<section class="section" id="contact"><div class="sectionhead"><div><div class="kicker">Get in touch</div><h2>Contact Us</h2><p class="sub">Sawal ya madad ke liye message bhejein.</p></div></div>
+<div class="panel"><p class="muted">Support ke liye apna message aur contact detail neeche dein. Is starter version mein form aapke configured `leads` table par depend karta hai.</p><form id="contactForm" class="two"><div><label>Your Name</label><input id="contactName" required><label>Email / Phone</label><input id="contactPhone" required></div><div><label>Message</label><textarea id="contactMessage" rows="4" required></textarea><button class="btn" type="submit">Send Message</button><p class="msg" id="contactMsg"></p></div></form></div>
+</section>
+
+<section class="section" id="admin"><div class="sectionhead"><div><div class="kicker">Restricted access</div><h2>Admin Login</h2><p class="sub">Sirf authorized admin account se dashboard access karein.</p></div></div>
+<div class="panel"><form id="adminLogin" class="two"><div><label>Admin Email</label><input id="adminEmail" type="email" required autocomplete="username"></div><div><label>Password</label><input id="adminPass" type="password" required autocomplete="current-password"></div><div><button class="btn" type="submit">Admin Login</button> <button class="btn light hidden" type="button" id="adminLogout">Logout</button><p class="msg" id="adminMsg"></p></div></form>
+<div id="adminDashboard" class="hidden adminarea"><h3>Phone Listings Management</h3><div style="overflow:auto"><table><tbody id="listingRows"></tbody></table></div></div>
+</div></section>
+</main>
+<footer><div class="footwrap"><div><strong>OLD PHONE BAZAAR</strong><p style="color:#c6d7f6;font-size:12px">Buy • Sell • Vintage • Connect</p></div><div class="footlinks"><a href="#home">Home</a><a href="#buy">Buy Phones</a><a href="#sell">Sell Phone</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#admin">Admin</a></div><small>© 2026 OLD PHONE BAZAAR</small></div></footer>
+
+<script type="module">
+import {createClient} from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
+const db=createClient('https://jdaokyirlwzmgjclpbri.supabase.co','sb_publishable_SXN4M4wy-8sL3B-47aqpFA_mxCRrd4W');
+const $=id=>document.getElementById(id);
+const safe=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let seller=null,authMode='signup',activeChatId=null,phones=[],filter='all';
+window.setFilter=f=>{filter=f;document.querySelectorAll('[data-filter]').forEach(b=>b.classList.toggle('active',b.dataset.filter===f));renderPhones()};
+function classify(p){const c=String(p.category||'').toLowerCase(),v=String(p.condition||'').toLowerCase(),d=String(p.details||'').toLowerCase(),m=String(p.model||'').toLowerCase();if(c==='vintage'||v==='vintage'||d.includes('category: vintage')||/nokia 3310|motorola|sony ericsson|vintage/.test(m))return 'vintage';if(c==='keypad'||v==='keypad'||d.includes('category: keypad'))return 'keypad';return 'smartphone'}
+function renderPhones(){const grid=$('phoneGrid');grid.innerHTML='';const q=$('searchPhone').value.trim().toLowerCase();const items=phones.filter(p=>(filter==='all'||classify(p)===filter)&&(!q||String(p.model||'').toLowerCase().includes(q)||String(p.city||'').toLowerCase().includes(q)));$('listingMsg').textContent=items.length?items.length+' approved listing(s)':'';if(!items.length){grid.innerHTML='<div class="panel" style="grid-column:1/-1"><p class="muted">Is category mein abhi koi approved phone listed nahi hai. Aap pehle seller ke roop mein listing add kar sakte hain.</p></div>';return}
+for(const p of items){const cat=classify(p),card=document.createElement('article');card.className='phonecard';const img=p.photo_urls?.[0];card.innerHTML='<div class="phoneimg">'+(img?'<img src="'+safe(img)+'" alt="Phone photo">':'<span class="phoneemoji">'+(cat==='vintage'?'📟':cat==='keypad'?'☎️':'📱')+'</span>')+'<span class="tag">'+(cat==='vintage'?'VINTAGE':cat.toUpperCase())+'</span></div><div class="phoneinfo"><h3>'+safe(p.model)+'</h3><div class="meta">'+safe(p.city||'')+' · '+safe(p.condition||'')+'</div><div class="price">₹'+Number(p.price||0).toLocaleString('en-IN')+'</div><div class="meta">'+safe(p.details||'')+'</div><div class="cardactions"><button class="btn small interest">Interested / Chat</button></div></div>';card.querySelector('.interest').onclick=()=>startChat(p);grid.append(card)}}
+async function loadPhones(){const {data,error}=await db.from('public_phone_listings').select('*').order('created_at',{ascending:false});if(error){$('listingMsg').textContent='Listings load nahi hui. Supabase view/policies check karne honge: '+error.message;return}phones=data||[];renderPhones()}
+document.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>setFilter(b.dataset.filter));$('searchBtn').onclick=renderPhones;$('searchPhone').addEventListener('keydown',e=>{if(e.key==='Enter')renderPhones()});
+function setAuthMode(m){authMode=m;$('signupTab').classList.toggle('active',m==='signup');$('signinTab').classList.toggle('active',m==='signin');$('authSubmit').textContent=m==='signup'?'Account Banayein':'Login Karein'}$('signupTab').onclick=()=>setAuthMode('signup');$('signinTab').onclick=()=>setAuthMode('signin');
+async function refreshSeller(){const {data:{user}}=await db.auth.getUser();seller=user;$('sellerArea').classList.toggle('hidden',!user);$('sellerLogout').classList.toggle('hidden',!user);$('authSubmit').classList.toggle('hidden',!!user);$('sellerEmail').disabled=!!user;$('sellerPassword').disabled=!!user;if(user){$('authMsg').textContent='Logged in: '+user.email;await loadChats()}else{$('authMsg').textContent='';$('chatList').innerHTML='<p class="muted">Chat dekhne ke liye login karein.</p>';$('chatPanel').classList.add('hidden')}}
+$('sellerAuth').onsubmit=async e=>{e.preventDefault();$('authMsg').textContent='Please wait...';const email=$('sellerEmail').value.trim(),password=$('sellerPassword').value;const r=authMode==='signup'?await db.auth.signUp({email,password}):await db.auth.signInWithPassword({email,password});if(r.error){$('authMsg').textContent=r.error.message;return}if(authMode==='signup'&&!r.data.session){$('authMsg').textContent='Signup request sent. Email confirmation enabled ho to email link confirm karke login karein.';return}await refreshSeller()};
+$('sellerLogout').onclick=async()=>{await db.auth.signOut();$('sellerEmail').disabled=false;$('sellerPassword').disabled=false;await refreshSeller()};
+$('listingForm').onsubmit=async e=>{e.preventDefault();if(!seller){$('listingFormMsg').textContent='Pehle login karein.';return}const files=[...$('photos').files];if(!files.length||files.length>5||files.some(f=>!f.type.startsWith('image/')||f.size>5*1024*1024)){$('listingFormMsg').textContent='1 se 5 image chunein. Har image 5 MB tak honi chahiye.';return}$('listingSubmit').disabled=true;$('listingFormMsg').textContent='Photos upload ho rahi hain...';try{const urls=[];for(const f of files){const ext=(f.name.split('.').pop()||'jpg').toLowerCase().replace(/[^a-z0-9]/g,'')||'jpg',path=seller.id+'/'+crypto.randomUUID()+'.'+ext;const {error}=await db.storage.from('phone-photos').upload(path,f,{contentType:f.type,upsert:false});if(error)throw error;urls.push(db.storage.from('phone-photos').getPublicUrl(path).data.publicUrl)}const condition=$('condition').value,category=$('category').value;const {error}=await db.from('phone_listings').insert({seller_id:seller.id,model:$('model').value.trim(),price:Number($('price').value),city:$('city').value.trim(),condition,details:'Category: '+category+' | '+($('specs').value?'Specs: '+$('specs').value+' | ':'')+$('details').value.trim(),photo_urls:urls,status:'pending'});if(error)throw error;$('listingFormMsg').textContent='Listing submit ho gayi. Admin approval ke baad public hogi. Vintage/Keypad category condition se identify hogi.';$('listingForm').reset()}catch(err){$('listingFormMsg').textContent='Error: '+(err.message||String(err))}finally{$('listingSubmit').disabled=false}};
+async function startChat(p){if(!seller){$('authMsg').textContent='Chat ke liye pehle Buyer/Seller account se login karein.';$('account').scrollIntoView({behavior:'smooth'});return}const {data,error}=await db.rpc('start_phone_chat',{p_listing_id:p.id});if(error){alert('Chat start nahi hui: '+error.message);return}await loadChats();await openChat(data,p.model)}
+async function loadChats(){if(!seller)return;const {data,error}=await db.from('phone_chats').select('id,listing_id,buyer_id,seller_id,created_at').order('created_at',{ascending:false});const list=$('chatList');if(error){list.textContent='Chat load error: '+error.message;return}list.innerHTML='';if(!data?.length){list.innerHTML='<p class="muted">Abhi koi chat nahi hai. Buy Phones mein Interested dabayein.</p>';return}for(const c of data){const b=document.createElement('button');b.className='btn light';b.style.width='100%';b.style.margin='5px 0';b.textContent='Phone chat · '+String(c.listing_id).slice(0,8);b.onclick=()=>openChat(c.id,'Private Phone Chat');list.append(b)}}
+async function openChat(id,title){activeChatId=id;$('chatPanel').classList.remove('hidden');$('chatTitle').textContent=title;await loadMessages()}
+async function loadMessages(){if(!activeChatId||!seller)return;const {data,error}=await db.from('phone_messages').select('id,sender_id,message,created_at').eq('chat_id',activeChatId).order('created_at',{ascending:true});if(error){$('chatMsg').textContent=error.message;return}const box=$('messages');box.innerHTML='';for(const m of data||[]){const d=document.createElement('div');d.className='bubble'+(m.sender_id===seller.id?' mine':'');d.textContent=m.message;box.append(d)}box.scrollTop=box.scrollHeight}
+$('sendMessage').onclick=async()=>{const message=$('chatText').value.trim();if(!message||!seller||!activeChatId)return;const {error}=await db.from('phone_messages').insert({chat_id:activeChatId,sender_id:seller.id,message});if(error){$('chatMsg').textContent=error.message;return}$('chatText').value='';await loadMessages()};$('refreshMessages').onclick=loadMessages;
+$('contactForm').onsubmit=async e=>{e.preventDefault();const {error}=await db.from('leads').insert({lead_type:'contact',name:$('contactName').value.trim(),phone:$('contactPhone').value.trim(),location:'Website',model:'Contact message',price:0,details:$('contactMessage').value.trim()});$('contactMsg').textContent=error?'Message send nahi hua: '+error.message:'Message submit ho gaya. Thank you!';if(!error)e.target.reset()};
+$('adminLogin').onsubmit=async e=>{e.preventDefault();const {error}=await db.auth.signInWithPassword({email:$('adminEmail').value,password:$('adminPass').value});if(error){$('adminMsg').textContent=error.message;return}$('adminMsg').textContent='Signed in. Admin permissions verify ho rahi hain...';$('adminLogout').classList.remove('hidden');await loadAdmin()};
+async function loadAdmin(){const {data,error}=await db.from('phone_listings').select('*').order('created_at',{ascending:false});if(error){$('adminMsg').textContent='Admin listing access denied: '+error.message+' (Supabase admin/RLS setup check karein)';return}$('adminDashboard').classList.remove('hidden');const body=$('listingRows');body.innerHTML='<tr><th>Model</th><th>Price</th><th>City</th><th>Status</th><th>Action</th></tr>';for(const p of data||[]){const tr=document.createElement('tr');tr.innerHTML='<td>'+safe(p.model)+'</td><td>₹'+safe(p.price)+'</td><td>'+safe(p.city)+'</td><td>'+safe(p.status)+'</td><td></td>';for(const [label,status] of [['Approve','active'],['Reject','rejected'],['Sold','sold']]){const b=document.createElement('button');b.className='btn small';b.style.margin='2px';b.textContent=label;b.onclick=async()=>{const {error}=await db.from('phone_listings').update({status}).eq('id',p.id);if(error){$('adminMsg').textContent=error.message;return}await loadAdmin();await loadPhones()};tr.lastElementChild.append(b)}body.append(tr)}$('adminMsg').textContent='Admin dashboard loaded.'}
+$('adminLogout').onclick=async()=>{await db.auth.signOut();$('adminDashboard').classList.add('hidden');$('adminLogout').classList.add('hidden');$('adminMsg').textContent='Logged out';await refreshSeller()};
+await refreshSeller();await loadPhones();
+</script>
+</body></html>
