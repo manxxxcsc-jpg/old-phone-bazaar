@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OLD PHONE BAZAAR | Buy & Sell Phones</title>
+<style>
+:root{--blue:#1456b8;--deep:#0b3478;--pale:#eaf2ff;--ink:#17243b;--muted:#64748b;--line:#dbe5f3;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f5f8fd;color:var(--ink);font:16px/1.55 Arial, sans-serif}
+a{color:inherit;text-decoration:none}.top{background:var(--deep);color:white;text-align:center;padding:7px 12px;font-size:13px}
+header{position:sticky;top:0;z-index:10;background:white;border-bottom:1px solid var(--line);box-shadow:0 3px 14px #0b34780d}
+.nav{max-width:1150px;margin:auto;padding:13px 18px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{font-size:21px;font-weight:900;letter-spacing:.3px;color:var(--deep)}.brand span{color:var(--blue)}
+nav{display:flex;gap:7px;flex-wrap:wrap}nav a{font-size:13px;font-weight:700;padding:8px 10px;border-radius:8px;color:#29415f}nav a:hover,nav a:focus{background:var(--pale);color:var(--blue)}
+.container{max-width:1100px;margin:auto;padding:28px 18px}.hero{background:linear-gradient(125deg,#0b3478,#1765ce);color:white;border-radius:20px;padding:48px 30px;margin-top:20px}
+.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.12;margin:0 0 12px}.hero p{max-width:650px;color:#e4eeff}
+.btn{display:inline-block;background:var(--blue);color:white;border:0;border-radius:9px;padding:11px 17px;font-weight:700;cursor:pointer}.btn.white{background:white;color:var(--deep)}.btn.alt{background:#eaf2ff;color:var(--deep)}
+section{scroll-margin-top:100px;margin:26px 0}.heading{margin-bottom:15px}.heading h2{margin:0;color:var(--deep);font-size:27px}.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}.card{background:white;border:1px solid var(--line);border-radius:14px;padding:19px;box-shadow:0 5px 18px #163e7108}.card h3{margin:0 0 8px;color:var(--deep)}
+form{display:grid;gap:10px;max-width:650px;background:white;border:1px solid var(--line);padding:20px;border-radius:14px}
+label{font-weight:700;font-size:14px}input,select,textarea{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:8px;font:inherit;background:white}textarea{min-height:100px;resize:vertical}
+.notice{padding:13px 15px;background:#fff8e6;border:1px solid #f1d58c;border-radius:10px;color:#704d0a;margin-top:14px}
+footer{background:#0b3478;color:white;margin-top:35px;padding:25px 18px;text-align:center}
+.small{font-size:13px}.tag{display:inline-block;background:var(--pale);color:var(--blue);padding:4px 9px;border-radius:20px;font-size:12px;font-weight:700}
+@media(max-width:600px){.nav{align-items:flex-start}.brand{font-size:19px}nav{gap:3px}nav a{padding:7px;font-size:12px}.hero{padding:32px 20px}}
+</style>
+</head>
+<body>
+<div class="top">OLD PHONE BAZAAR · पुराने और Vintage मोबाइल खरीदें और बेचें</div>
+<header><div class="nav">
+<a class="brand" href="#home">OLD PHONE <span>BAZAAR</span></a>
+<nav>
+<a href="#home">Home</a><a href="#buy">Buy Phones</a><a href="#vintage">Vintage</a><a href="#sell">Sell Phone</a><a href="#chat">Private Chat</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#admin">Admin</a>
+</nav></div></header>
+
+<main class="container">
+<section id="home" class="hero">
+<span class="tag">BLUE + WHITE PREMIUM</span>
+<h1>Find Your Next Phone.<br>Sell Your Old One.</h1>
+<p>OLD PHONE BAZAAR पर नए जैसे इस्तेमाल किए हुए मोबाइल और पुराने Vintage Phones खोजें। खरीदार और विक्रेता एक ही जगह जुड़ें।</p>
+<a class="btn white" href="#buy">फोन देखें</a> <a class="btn alt" href="#sell">फोन बेचें</a>
+</section>
+
+<section id="buy">
+<div class="heading"><h2>Buy Phones</h2><p class="muted">अपनी पसंद और बजट के अनुसार फोन खोजें।</p></div>
+<form onsubmit="event.preventDefault();alert('फोन की सूची दिखाने के लिए Supabase database जोड़ना बाकी है।')">
+<label>Brand या Model खोजें</label><input placeholder="जैसे Samsung, iPhone, Oppo">
+<label>Category</label><select><option>All Phones</option><option>Android</option><option>iPhone</option><option>Vintage Phones</option></select>
+<label>City</label><input placeholder="अपना शहर लिखें">
+<button class="btn">Search Phones</button>
+</form>
+<p class="muted small">फोन की असली लिस्टिंग दिखाने के लिए डेटाबेस कनेक्शन और Admin Approval सेट करना बाकी है।</p>
+</section>
+
+<section id="vintage">
+<div class="heading"><h2>Vintage Phones</h2><p class="muted">पुराने और संग्रह करने योग्य मोबाइल फोन के लिए अलग सेक्शन।</p></div>
+<div class="grid"><div class="card"><h3>Classic Nokia</h3><p class="muted">पुराने Nokia मॉडल की लिस्टिंग यहाँ दिखाई जाएगी।</p></div><div class="card"><h3>Classic Motorola</h3><p class="muted">पुराने Motorola मॉडल की लिस्टिंग यहाँ दिखाई जाएगी।</p></div><div class="card"><h3>Other Vintage Phones</h3><p class="muted">अन्य पुराने और दुर्लभ फोन यहाँ दिखाई जाएँगे।</p></div></div>
+</section>
+
+<section id="sell">
+<div class="heading"><h2>Sell Your Phone</h2><p class="muted">अपने फोन की जानकारी और फोटो देकर लिस्टिंग भेजें।</p></div>
+<form onsubmit="event.preventDefault();alert('यह फॉर्म अभी demo है। Seller account, photo storage और database connection जोड़ना बाकी है।')">
+<label>Brand / Model</label><input required placeholder="फोन का नाम">
+<label>RAM / Storage</label><input placeholder="जैसे 4GB / 64GB">
+<label>Price (₹)</label><input type="number" min="0" placeholder="कीमत">
+<label>Condition</label><select><option>Good</option><option>Like New</option><option>Average</option><option>For Parts</option></select>
+<label>City</label><input placeholder="शहर">
+<label>Phone Photos (अधिकतम 5)</label><input type="file" accept="image/*" multiple>
+<label>Description</label><textarea placeholder="फोन की स्थिति और जानकारी"></textarea>
+<button class="btn">Submit Phone</button>
+</form>
+<div class="notice">विक्रेता की फोटो अपलोड, अकाउंट और Admin Approval को Supabase से जोड़ना अभी बाकी है।</div>
+</section>
+
+<section id="chat">
+<div class="heading"><h2>Private Chat</h2><p class="muted">खरीदार और विक्रेता की बातचीत निजी रखने के लिए।</p></div>
+<div class="grid"><div class="card"><h3>Buyer / Seller Login</h3><label>Email</label><input type="email" placeholder="Email"><label>Password</label><input type="password" placeholder="Password"><p><button class="btn" type="button" onclick="alert('Private Chat के लिए Supabase Auth और RLS setup बाकी है।')">Login</button></p></div><div class="card"><h3>My Chats</h3><p class="muted">लॉगिन के बाद आपकी बातचीत यहाँ दिखाई जाएगी।</p></div></div>
+<div class="notice">Private messaging और phone number privacy के लिए Supabase Auth, chat tables और RLS policies जरूरी हैं।</div>
+</section>
+
+<section id="about">
+<div class="heading"><h2>About Us</h2></div><div class="card"><p>OLD PHONE BAZAAR इस्तेमाल किए हुए और Vintage मोबाइल फोन खरीदने-बेचने के लिए बनाया गया प्लेटफॉर्म है। हमारा उद्देश्य खरीदारों और विक्रेताओं को एक जगह जोड़ना है।</p><p>फोन नंबर सार्वजनिक दिखाने के बजाय वेबसाइट के अंदर निजी बातचीत की सुविधा देने की योजना है।</p></div>
+</section>
+
+<section id="contact">
+<div class="heading"><h2>Contact Us</h2><p class="muted">हमें अपना संदेश भेजें।</p></div>
+<form onsubmit="event.preventDefault();alert('Contact form भेजने के लिए backend connection बाकी है।')">
+<label>आपका नाम</label><input required placeholder="नाम">
+<label>Email</label><input type="email" required placeholder="Email">
+<label>Message</label><textarea required placeholder="अपना संदेश लिखें"></textarea>
+<button class="btn">Send Message</button>
+</form>
+</section>
+
+<section id="admin">
+<div class="heading"><h2>Admin Login</h2><p class="muted">केवल अधिकृत Admin के लिए।</p></div>
+<form onsubmit="event.preventDefault();alert('Admin Login को Supabase Auth और सुरक्षित RLS policies से जोड़ना बाकी है। यह फॉर्म अभी लॉगिन नहीं करता।')">
+<label>Admin Email</label><input type="email" required placeholder="Admin email">
+<label>Password</label><input type="password" required placeholder="Password">
+<button class="btn">Admin Login</button>
+</form>
+<div class="notice">महत्वपूर्ण: यह अभी केवल एक HTML डिजाइन है। असली Admin Login और डेटा सुरक्षा के लिए Supabase Auth तथा Database RLS policies जोड़ना जरूरी है।</div>
+</section>
+</main>
+<footer><strong>OLD PHONE BAZAAR</strong><br><span class="small">Blue + White Premium · © 2026</span></footer>
+</body>
+</html>
