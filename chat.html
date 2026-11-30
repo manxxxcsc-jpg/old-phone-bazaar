@@ -1,14 +1,112 @@
+
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Private Chat | OLD PHONE BAZAAR</title><link rel="stylesheet" href="style.css"></head>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Private Chat | OLD PHONE BAZAAR</title>
+<link rel="stylesheet" href="style.css">
+</head>
 <body>
+
 <div class="topbar">Buy and sell pre-owned phones with confidence</div>
-<header><div class="nav"><a class="brand" href="index.html">OLD PHONE <span>BAZAAR</span></a>
+
+<header>
+<div class="nav">
+<a class="brand" href="index.html">OLD PHONE <span>BAZAAR</span></a>
 <nav>
-<a href="index.html">Home</a><a href="buy.html">Buy Phones</a><a href="vintage.html">Vintage</a><a href="sell.html">Sell Phone</a><a href="chat.html">Private Chat</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="admin.html">Admin</a>
-</nav></div></header>
+<a href="index.html">Home</a>
+<a href="buy.html">Buy Phones</a>
+<a href="vintage.html">Vintage</a>
+<a href="sell.html">Sell Phone</a>
+<a href="chat.html">Private Chat</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a href="admin.html">Admin</a>
+</nav>
+</div>
+</header>
+
 <main class="container">
-<div class="section-head"><h1>Private Chat</h1><p class="muted">Buyer and seller conversations stay private to their participants.</p></div>
-<div class="card"><h3>Account Login / Registration</h3><div class="grid"><div><label>Email</label><input id="auth-email" type="email" placeholder="Your email"></div><div><label>Password</label><input id="auth-password" type="password" placeholder="Password"></div></div><label>Your name (new account only)</label><input id="auth-name" placeholder="Full name"><div class="actions"><button class="btn" id="signup-btn" type="button">Create Account</button><button class="btn outline" id="login-btn" type="button">Login</button><button class="btn outline hidden" id="logout-btn" type="button">Logout</button></div><div id="auth-status" class="status">Not signed in</div></div>
-<div class="grid" style="margin-top:20px"><div class="card"><h3>Your conversations</h3><div id="conversation-list">Sign in to load conversations.</div></div><div class="card"><h3>Messages</h3><div id="chat-messages" class="chat-box"></div><form id="message-form"><label>Message</label><input id="message-text" required placeholder="Write a message"><button class="btn" type="submit" style="margin-top:10px">Send</button></form><div id="chat-status" class="status">Select a conversation.</div></div></div>
-</main><footer><div class="foot"><div><b>OLD PHONE BAZAAR</b><br><span>Pre-owned phones, made simple.</span></div><div><a href="about.html">About</a><a href="contact.html">Contact</a><a href="chat.html">Private Chat</a></div><div>© 2026 Old Phone Bazaar</div></div></footer>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="app.js"></script></body></html>
+
+<div class="section-head">
+<h1>Private Chat Room</h1>
+<p class="muted">Chat privately with buyers and sellers.</p>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<h3>Create Account</h3>
+<label>Your Name</label>
+<input id="auth-name" placeholder="Full name">
+
+<label>Email</label>
+<input id="signup-email" type="email" placeholder="Your email">
+
+<label>Password</label>
+<input id="signup-password" type="password" placeholder="Create password">
+
+<button class="btn" id="signup-btn" type="button">Create Account</button>
+</div>
+
+<div class="card">
+<h3>Login</h3>
+<label>Email</label>
+<input id="login-email" type="email" placeholder="Your email">
+
+<label>Password</label>
+<input id="login-password" type="password" placeholder="Password">
+
+<button class="btn" id="login-btn" type="button">Login</button>
+<button class="btn outline hidden" id="logout-btn" type="button">Logout</button>
+
+<div id="auth-status" class="status">Not signed in</div>
+</div>
+
+</div>
+
+<div class="grid" style="margin-top:20px">
+
+<div class="card">
+<h3>Your Conversations</h3>
+<div id="conversation-list">Please sign in first.</div>
+</div>
+
+<div class="card">
+<h3>Messages</h3>
+<div id="chat-messages" class="chat-box">
+Select a conversation to start chatting.
+</div>
+
+<form id="message-form">
+<label>Write Message</label>
+<input id="message-text" required placeholder="Type your message...">
+<button class="btn" type="submit" style="margin-top:10px">Send Message</button>
+</form>
+
+<div id="chat-status" class="status">Select a conversation.</div>
+</div>
+
+</div>
+
+</main>
+
+<footer>
+<div class="foot">
+<div><b>OLD PHONE BAZAAR</b><br>
+<span>Pre-owned phones, made simple.</span></div>
+<div>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a href="chat.html">Private Chat</a>
+</div>
+<div>© 2026 Old Phone Bazaar</div>
+</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
