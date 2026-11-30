@@ -1,7 +1,12 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contact Us | OLD PHONE BAZAAR</title><link rel="stylesheet" href="style.css"></head>
-<body><div class="topbar">Buy and sell pre-owned phones with confidence</div>
+<body>
+<div class="topbar">Buy and sell pre-owned phones with confidence</div>
 <header><div class="nav"><a class="brand" href="index.html">OLD PHONE <span>BAZAAR</span></a>
 <nav>
 <a href="index.html">Home</a><a href="buy.html">Buy Phones</a><a href="vintage.html">Vintage</a><a href="sell.html">Sell Phone</a><a href="chat.html">Private Chat</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="admin.html">Admin</a>
-</nav></div></header><main class="container"><div class="section-head"><h1>Contact Us</h1><p class="muted">Send a message to the Old Phone Bazaar team.</p></div><form class="form" data-demo-form><label>Your name</label><input required placeholder="Enter your name"><label>Email</label><input type="email" required placeholder="name@example.com"><label>Subject</label><input placeholder="How can we help?"><label>Message</label><textarea required placeholder="Write your message"></textarea><button class="btn" type="submit" style="margin-top:18px">Send Message</button><p class="muted" data-form-message></p></form></main><footer><div class="foot"><div><b>OLD PHONE BAZAAR</b><br><span>Pre-owned phones, made simple.</span></div><div><a href="about.html">About</a><a href="contact.html">Contact</a><a href="chat.html">Private Chat</a></div><div>© 2026 Old Phone Bazaar</div></div></footer><script src="app.js"></script></body></html>
+</nav></div></header>
+<main class="container">
+<div class="section-head"><h1>Contact Us</h1><p class="muted">Send a message to the Old Phone Bazaar team.</p></div><form class="form" id="contact-form"><label>Your name</label><input name="name" required><label>Email</label><input name="email" type="email" required><label>Subject</label><input name="subject"><label>Message</label><textarea name="message" required></textarea><button class="btn" type="submit" style="margin-top:18px">Send Message</button><div id="contact-status" class="status"></div></form>
+</main><footer><div class="foot"><div><b>OLD PHONE BAZAAR</b><br><span>Pre-owned phones, made simple.</span></div><div><a href="about.html">About</a><a href="contact.html">Contact</a><a href="chat.html">Private Chat</a></div><div>© 2026 Old Phone Bazaar</div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="app.js"></script></body></html>

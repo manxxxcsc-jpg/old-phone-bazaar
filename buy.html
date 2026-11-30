@@ -1,7 +1,14 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Buy Phones | OLD PHONE BAZAAR</title><link rel="stylesheet" href="style.css"></head>
-<body><div class="topbar">Buy and sell pre-owned phones with confidence</div>
+<body>
+<div class="topbar">Buy and sell pre-owned phones with confidence</div>
 <header><div class="nav"><a class="brand" href="index.html">OLD PHONE <span>BAZAAR</span></a>
 <nav>
 <a href="index.html">Home</a><a href="buy.html">Buy Phones</a><a href="vintage.html">Vintage</a><a href="sell.html">Sell Phone</a><a href="chat.html">Private Chat</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="admin.html">Admin</a>
-</nav></div></header><main class="container"><div class="section-head"><h1>Buy Phones</h1><p class="muted">Find a phone that matches your needs and budget.</p></div><div class="card"><form data-demo-form><label>Search brand or model</label><input placeholder="e.g. Samsung Galaxy, iPhone, Oppo"><label>Phone category</label><select><option>All phones</option><option>Android</option><option>iPhone</option><option>Vintage phones</option></select><label>City</label><input placeholder="Enter city"><button class="btn" type="submit">Search Phones</button><p class="muted" data-form-message></p></form></div><div class="note">Phone listings will appear here after the database, public listing view, and admin approval workflow are connected.</div></main><footer><div class="foot"><div><b>OLD PHONE BAZAAR</b><br><span>Pre-owned phones, made simple.</span></div><div><a href="about.html">About</a><a href="contact.html">Contact</a><a href="chat.html">Private Chat</a></div><div>© 2026 Old Phone Bazaar</div></div></footer><script src="app.js"></script></body></html>
+</nav></div></header>
+<main class="container">
+<div class="section-head"><h1>Buy Phones</h1><p class="muted">Browse approved listings. Contact sellers through private chat.</p></div>
+<form class="card" id="search-form"><div class="grid"><div><label>Brand or model</label><input id="search-term" placeholder="Samsung, iPhone, Oppo..."></div><div><label>City</label><input id="search-city" placeholder="Enter city"></div><div><label>Category</label><select id="search-category"><option value="">All phones</option><option value="Regular smartphone">Smartphone</option><option value="Vintage phone">Vintage phone</option></select></div></div><button class="btn" type="submit">Search Phones</button></form>
+<div id="listing-status" class="status">Loading approved phones...</div><div id="phone-listings" class="phone-grid"></div>
+</main><footer><div class="foot"><div><b>OLD PHONE BAZAAR</b><br><span>Pre-owned phones, made simple.</span></div><div><a href="about.html">About</a><a href="contact.html">Contact</a><a href="chat.html">Private Chat</a></div><div>© 2026 Old Phone Bazaar</div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="app.js"></script></body></html>
