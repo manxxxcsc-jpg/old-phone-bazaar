@@ -128,6 +128,30 @@ refreshAuth().then(loadConversations);
   });
 
   $("admin-login")?.addEventListener("click",async()=>{
+  const {error}=await client.auth.signInWithPassword({
+    email:$("admin-email").value.trim(),
+    password:$("admin-password").value
+  });
+
+  if(error){
+    msg("admin-status",error.message,"error");
+    return;
+  }
+
+  const s=await session();
+  const {data:profile}=await client.from("profiles")
+    .select("role")
+    .eq("id",s.user.id)
+    .maybeSingle();
+
+  if(profile?.role!=="admin"){
+    await client.auth.signOut();
+    msg("admin-status","This account is not authorized as admin.","error");
+    return;
+  }
+
+  location.href="admin-dashboard.html";
+});
     const {error}=await client.auth.signInWithPassword({email:$("admin-email").value.trim(),password:$("admin-password").value});
     if(error){msg("admin-status",error.message,"error");return;}
     const s=await session();
