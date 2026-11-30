@@ -32,8 +32,10 @@
   $("signup-btn")?.addEventListener("click",signUp);
   $("login-btn")?.addEventListener("click",login);
   $("logout-btn")?.addEventListener("click",logout);
-  client.auth.onAuthStateChange(()=>{setTimeout(refreshAuth,0);});
-  refreshAuth();
+  client.auth.onAuthStateChange(()=>{
+  setTimeout(async()=>{await refreshAuth(); await loadConversations();},0);
+});
+refreshAuth().then(loadConversations);
 
   async function loadListings(){
     const host=$("phone-listings"); if(!host)return;
